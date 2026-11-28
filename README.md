@@ -8,7 +8,7 @@ Capstone Project — Semester 7
 
 ## Overview
 
-AyurSutra is a web-based management system for Panchakarma Ayurvedic treatment centres. It covers the full clinical workflow from patient registration through therapy appointment confirmation, with an AI scheduling recommendation layer powered by Google Gemini.
+AyurSutra is a web-based management system for Panchakarma Ayurvedic treatment centres. It covers the full clinical workflow from patient registration through therapy appointment confirmation, with an AI scheduling recommendation.
 
 This repository contains the **Phase 1 prototype** — a fully functional frontend application with complete UI, service layer, and mock data. All Phase 2 backend and AI code is specified in the documentation.
 
