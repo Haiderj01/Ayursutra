@@ -1,6 +1,6 @@
 # AyurSutra
 
-> AI-Enabled Panchakarma Patient Management & Smart Therapy Scheduling System
+> AI-Enabled Panchakarma Patient Management
 
 A full-stack healthcare management platform designed specifically for Panchakarma and Ayurvedic treatment centres. AyurSutra streamlines patient registration, electronic medical records, therapy scheduling, appointment management, billing workflows, and AI-powered assistance.
 
